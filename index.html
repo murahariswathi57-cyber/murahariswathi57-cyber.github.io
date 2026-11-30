@@ -1,165 +1,407 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Swathi | My Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Swathi | Developer Portfolio</title>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #f5f3ff;
-            color: #252044;
-            line-height: 1.7;
-        }
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #080817;
+    color: #fff;
+    overflow-x: hidden;
+}
 
-        header {
-            background: #211b45;
-            color: white;
-            padding: 55px 20px;
-            text-align: center;
-        }
+body::before {
+    content: "";
+    position: fixed;
+    width: 450px;
+    height: 450px;
+    background: #7928ca;
+    filter: blur(160px);
+    opacity: .25;
+    top: 5%;
+    left: -150px;
+    z-index: -1;
+}
 
-        header h1 {
-            font-size: 38px;
-        }
+body::after {
+    content: "";
+    position: fixed;
+    width: 400px;
+    height: 400px;
+    background: #ff4da6;
+    filter: blur(170px);
+    opacity: .18;
+    bottom: 0;
+    right: -130px;
+    z-index: -1;
+}
 
-        header p {
-            color: #d8d0ff;
-        }
+header {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 35px 20px;
+    position: relative;
+}
 
-        nav {
-            background: #382d69;
-            padding: 15px;
-            text-align: center;
-        }
+.logo {
+    width: 125px;
+    height: 125px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #c77dff;
+    box-shadow: 0 0 20px #a855f7,
+                0 0 55px #7928ca;
+    animation: float 3s ease-in-out infinite;
+    margin-bottom: 28px;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 12px;
-        }
+@keyframes float {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-15px) rotate(4deg); }
+}
 
-        section {
-            max-width: 850px;
-            margin: 25px auto;
-            padding: 28px;
-            background: white;
-            border-radius: 14px;
-        }
+h1 {
+    font-size: clamp(38px, 7vw, 65px);
+    font-weight: 800;
+    background: linear-gradient(90deg, #c084fc, #ff75b5);
+    -webkit-background-clip: text;
+    color: transparent;
+}
 
-        h2 {
-            color: #6245b5;
-            margin-bottom: 12px;
-        }
+.role {
+    font-size: 23px;
+    color: #d8b4fe;
+    margin: 15px 0;
+}
 
-        .project {
-            background: #f0edff;
-            padding: 14px;
-            border-radius: 10px;
-            margin: 12px 0;
-        }
+.intro {
+    max-width: 650px;
+    color: #c4c4d4;
+    line-height: 1.8;
+    font-size: 16px;
+}
 
-        footer {
-            background: #211b45;
-            color: white;
-            text-align: center;
-            padding: 20px;
-        }
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+}
 
-        a {
-            color: #6245b5;
-        }
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(90deg, #8b5cf6, #ec4899);
+    font-weight: 600;
+    transition: .3s;
+}
 
-        nav a {
-            color: white;
-        }
-    </style>
+.btn:hover {
+    transform: translateY(-5px) scale(1.04);
+    box-shadow: 0 0 25px #a855f7;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid #a855f7;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 20px;
+    background: rgba(12, 12, 32, .85);
+    backdrop-filter: blur(15px);
+    border-top: 1px solid #ffffff15;
+    border-bottom: 1px solid #ffffff15;
+}
+
+nav a {
+    text-decoration: none;
+    color: #ddd;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #d8a4ff;
+}
+
+section {
+    max-width: 1050px;
+    margin: auto;
+    padding: 75px 25px;
+}
+
+.section-title {
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 35px;
+    color: #d8b4fe;
+}
+
+.glass {
+    background: rgba(255,255,255,.045);
+    border: 1px solid rgba(192,132,252,.22);
+    border-radius: 20px;
+    padding: 30px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 10px 35px #00000030;
+    transition: .3s;
+}
+
+.glass:hover {
+    transform: translateY(-6px);
+    border-color: #c084fc;
+    box-shadow: 0 10px 35px #9333ea25;
+}
+
+.about-text {
+    color: #c8c8d8;
+    line-height: 1.9;
+    text-align: center;
+}
+
+.skills-grid, .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.skill-card {
+    text-align: center;
+    font-size: 19px;
+    font-weight: 600;
+    color: #e9d5ff;
+    padding: 28px 15px;
+}
+
+.skill-card span {
+    display: block;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.project-card h3 {
+    color: #e9b4ff;
+    margin-bottom: 14px;
+}
+
+.project-card p {
+    color: #c4c4d4;
+    line-height: 1.7;
+}
+
+.project-tag {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 6px 12px;
+    background: #8b5cf633;
+    border-radius: 20px;
+    color: #d8b4fe;
+    font-size: 13px;
+}
+
+.contact-box {
+    text-align: center;
+    line-height: 2;
+}
+
+.contact-box p {
+    color: #c4c4d4;
+    margin-bottom: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+    border-top: 1px solid #ffffff15;
+}
+
+.reveal {
+    animation: appear 1s ease both;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width:600px) {
+    nav { gap: 18px; }
+    .role { font-size: 19px; }
+    section { padding: 55px 18px; }
+    .glass { padding: 22px; }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <header>
-        <img src="portfolio%20logo.jpeg" alt="Swathi Logo" style="width:110px;height:110px;object-fit:cover;border-radius:50%;margin-bottom:15px;">
-        <h1>Hi, I'm Swathi! 👋</h1>
-        <p>Aspiring Software Developer | BTech Student</p>
-        <p>Python | Java | Web Development | Artificial Intelligence</p>
-    </header>
+<header class="reveal">
+    <img src="portfolio%20logo.jpeg" alt="Swathi MS Logo" class="logo">
 
-    <nav>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-    </nav>
+    <h1>Hi, I'm Swathi! 👋</h1>
 
-    <section id="about">
-        <h2>About Me</h2>
-        <p>
-            Hello! I am Swathi, a BTech student interested in
+    <div class="role">Aspiring Software Developer</div>
+
+    <p class="intro">
+        BTech Student | Python | Java | Web Development | Artificial Intelligence
+        <br><br>
+        Passionate about technology, creative problem solving
+        and building meaningful projects.
+    </p>
+
+    <div class="buttons">
+        <a href="#projects" class="btn">Explore My Projects ✨</a>
+        <a href="https://github.com/murahriswathi57-cyber"
+           target="_blank" rel="noopener" class="btn btn-outline">
+           GitHub Profile
+        </a>
+    </div>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about" class="reveal">
+    <h2 class="section-title">About Me 💜</h2>
+    <div class="glass">
+        <p class="about-text">
+            Hello! I'm Swathi, a BTech student interested in
             programming, software development and Artificial Intelligence.
-            I enjoy learning new technologies and building projects.
+            I enjoy learning new technologies, improving my coding skills
+            and creating useful projects.
+            My goal is to become a skilled software developer
+            and turn creative ideas into reality.
         </p>
-    </section>
+    </div>
+</section>
 
-    <section id="skills">
-        <h2>My Skills</h2>
-        <p>
-            Python | Java | HTML | CSS | JavaScript | GitHub | Streamlit
-        </p>
-    </section>
+<section id="skills">
+    <h2 class="section-title">My Skills 🚀</h2>
+    <div class="skills-grid">
+        <div class="glass skill-card">
+            <span>🐍</span>Python
+        </div>
+        <div class="glass skill-card">
+            <span>☕</span>Java
+        </div>
+        <div class="glass skill-card">
+            <span>🌐</span>HTML & CSS
+        </div>
+        <div class="glass skill-card">
+            <span>⚡</span>JavaScript
+        </div>
+        <div class="glass skill-card">
+            <span>🤖</span>Artificial Intelligence
+        </div>
+        <div class="glass skill-card">
+            <span>🗄️</span>SQL
+        </div>
+    </div>
+</section>
 
-    <section id="projects">
-        <h2>My Projects</h2>
+<section id="projects">
+    <h2 class="section-title">My Projects 💻</h2>
 
-        <div class="project">
+    <div class="projects-grid">
+
+        <div class="glass project-card">
             <h3>AI Email Writer</h3>
-            <p>
-                An application that helps generate professional emails using AI.
-            </p>
+            <p>A simple application that helps generate
+            professional email content using AI.</p>
+            <span class="project-tag">Python</span>
+            <span class="project-tag">AI</span>
         </div>
 
-        <div class="project">
-            <h3>Weather Application</h3>
-            <p>
-                A web application that displays weather information.
-            </p>
+        <div class="glass project-card">
+            <h3>Weather App</h3>
+            <p>A weather application designed to display
+            weather information in a user-friendly interface.</p>
+            <span class="project-tag">HTML</span>
+            <span class="project-tag">CSS</span>
         </div>
 
-        <div class="project">
+        <div class="glass project-card">
             <h3>News Finder</h3>
-            <p>
-                An application to search and explore news articles.
-            </p>
+            <p>A web application that helps users explore
+            and search for news articles.</p>
+            <span class="project-tag">Python</span>
+            <span class="project-tag">Streamlit</span>
         </div>
 
-        <div class="project">
-            <h3>AI PDF Chatbot using RAG</h3>
-            <p>
-                My upcoming project using Retrieval Augmented Generation.
-            </p>
+        <div class="glass project-card">
+            <h3>AI Travel Planner</h3>
+            <p>An AI-based project designed to help users
+            plan trips based on their preferences.</p>
+            <span class="project-tag">Python</span>
+            <span class="project-tag">AI</span>
         </div>
-    </section>
 
-    <section id="contact">
-        <h2>Contact Me</h2>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Let's Connect 💌</h2>
+    <div class="glass contact-box">
         <p>
-            GitHub:
-            <a href="https://github.com/murahariswathi57-cyber">
-                Visit my GitHub
-            </a>
+            Thank you for visiting my portfolio!
+            <br>
+            I'm always excited to learn, collaborate
+            and explore new opportunities.
         </p>
-    </section>
+        <a href="https://github.com/murahriswathi57-cyber"
+           target="_blank" rel="noopener" class="btn">
+           Connect on GitHub
+        </a>
+    </div>
+</section>
 
-    <footer>
-        <p>© 2026 Swathi | My Personal Portfolio</p>
-    </footer>
+<footer>
+    <p>Designed with 💜 by Swathi</p>
+    <p>© 2026 Swathi | All Rights Reserved</p>
+</footer>
 
 </body>
 </html>
