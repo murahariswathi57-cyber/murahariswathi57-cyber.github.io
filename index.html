@@ -3,404 +3,335 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Swathi | Developer Portfolio</title>
+<title>Swathi | Creative Developer</title>
 
 <style>
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
 }
 
 body {
-    font-family: 'Segoe UI', sans-serif;
-    background: #080817;
-    color: #fff;
-    overflow-x: hidden;
-}
-
-body::before {
-    content: "";
-    position: fixed;
-    width: 450px;
-    height: 450px;
-    background: #7928ca;
-    filter: blur(160px);
-    opacity: .25;
-    top: 5%;
-    left: -150px;
-    z-index: -1;
-}
-
-body::after {
-    content: "";
-    position: fixed;
-    width: 400px;
-    height: 400px;
-    background: #ff4da6;
-    filter: blur(170px);
-    opacity: .18;
-    bottom: 0;
-    right: -130px;
-    z-index: -1;
+  font-family: Arial, sans-serif;
+  background: #061526;
+  color: #f4faff;
+  overflow-x: hidden;
 }
 
 header {
-    min-height: 90vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 35px 20px;
-    position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: rgba(6,21,38,0.9);
+  position: sticky;
+  top: 0;
+  z-index: 10;
 }
 
 .logo {
-    width: 125px;
-    height: 125px;
-    object-fit: cover;
-    border-radius: 50%;
-    border: 3px solid #c77dff;
-    box-shadow: 0 0 20px #a855f7,
-                0 0 55px #7928ca;
-    animation: float 3s ease-in-out infinite;
-    margin-bottom: 28px;
-}
-
-@keyframes float {
-    0%, 100% { transform: translateY(0) rotate(0deg); }
-    50% { transform: translateY(-15px) rotate(4deg); }
-}
-
-h1 {
-    font-size: clamp(38px, 7vw, 65px);
-    font-weight: 800;
-    background: linear-gradient(90deg, #c084fc, #ff75b5);
-    -webkit-background-clip: text;
-    color: transparent;
-}
-
-.role {
-    font-size: 23px;
-    color: #d8b4fe;
-    margin: 15px 0;
-}
-
-.intro {
-    max-width: 650px;
-    color: #c4c4d4;
-    line-height: 1.8;
-    font-size: 16px;
-}
-
-.buttons {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 15px;
-    margin-top: 30px;
-}
-
-.btn {
-    display: inline-block;
-    padding: 13px 25px;
-    border-radius: 30px;
-    text-decoration: none;
-    color: white;
-    background: linear-gradient(90deg, #8b5cf6, #ec4899);
-    font-weight: 600;
-    transition: .3s;
-}
-
-.btn:hover {
-    transform: translateY(-5px) scale(1.04);
-    box-shadow: 0 0 25px #a855f7;
-}
-
-.btn-outline {
-    background: transparent;
-    border: 1px solid #a855f7;
-}
-
-nav {
-    position: sticky;
-    top: 0;
-    z-index: 10;
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 30px;
-    padding: 20px;
-    background: rgba(12, 12, 32, .85);
-    backdrop-filter: blur(15px);
-    border-top: 1px solid #ffffff15;
-    border-bottom: 1px solid #ffffff15;
+  color: #36e0df;
+  font-size: 25px;
+  font-weight: bold;
 }
 
 nav a {
-    text-decoration: none;
-    color: #ddd;
-    transition: .3s;
+  color: white;
+  text-decoration: none;
+  margin-left: 22px;
+  font-size: 14px;
 }
 
 nav a:hover {
-    color: #d8a4ff;
+  color: #36e0df;
+}
+
+.hero {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 10%;
+  gap: 40px;
+}
+
+.hero-text {
+  max-width: 550px;
+}
+
+.tag {
+  color: #ff9b54;
+  letter-spacing: 3px;
+  font-size: 13px;
+}
+
+h1 {
+  font-size: clamp(42px, 7vw, 75px);
+  margin: 20px 0;
+}
+
+h1 span {
+  color: #36e0df;
+}
+
+.hero-text p {
+  color: #b8c8d8;
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 13px 25px;
+  border-radius: 30px;
+  background: #36e0df;
+  color: #061526;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.planet-area {
+  width: 300px;
+  height: 300px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.planet {
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 25%, #a6ffff, #21b8c4 45%, #07516e 80%);
+  box-shadow: 0 0 55px #1bd8d8;
+  animation: float 4s ease-in-out infinite;
+}
+
+.orbit {
+  position: absolute;
+  width: 290px;
+  height: 100px;
+  border: 3px solid #ff9b54;
+  border-radius: 50%;
+  transform: rotate(-25deg);
+  animation: spin 8s linear infinite;
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-18px); }
+}
+
+@keyframes spin {
+  from { transform: rotate(-25deg); }
+  to { transform: rotate(335deg); }
 }
 
 section {
-    max-width: 1050px;
-    margin: auto;
-    padding: 75px 25px;
+  padding: 75px 10%;
 }
 
 .section-title {
-    font-size: 32px;
-    text-align: center;
-    margin-bottom: 35px;
-    color: #d8b4fe;
+  color: #36e0df;
+  font-size: 32px;
+  margin-bottom: 30px;
 }
 
-.glass {
-    background: rgba(255,255,255,.045);
-    border: 1px solid rgba(192,132,252,.22);
-    border-radius: 20px;
-    padding: 30px;
-    backdrop-filter: blur(15px);
-    box-shadow: 0 10px 35px #00000030;
-    transition: .3s;
+.about p {
+  color: #c4d2df;
+  line-height: 1.9;
+  max-width: 850px;
 }
 
-.glass:hover {
-    transform: translateY(-6px);
-    border-color: #c084fc;
-    box-shadow: 0 10px 35px #9333ea25;
+.skills, .projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
 }
 
-.about-text {
-    color: #c8c8d8;
-    line-height: 1.9;
-    text-align: center;
+.card {
+  background: #102b43;
+  border: 1px solid #24516b;
+  border-radius: 15px;
+  padding: 25px;
+  transition: 0.3s;
 }
 
-.skills-grid, .projects-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 22px;
+.card:hover {
+  transform: translateY(-8px);
+  border-color: #36e0df;
+  box-shadow: 0 8px 25px rgba(54,224,223,0.15);
 }
 
-.skill-card {
-    text-align: center;
-    font-size: 19px;
-    font-weight: 600;
-    color: #e9d5ff;
-    padding: 28px 15px;
+.card h3 {
+  color: #36e0df;
+  margin-bottom: 12px;
 }
 
-.skill-card span {
-    display: block;
-    font-size: 32px;
-    margin-bottom: 12px;
+.card p {
+  color: #c4d2df;
+  line-height: 1.6;
+  font-size: 14px;
 }
 
-.project-card h3 {
-    color: #e9b4ff;
-    margin-bottom: 14px;
+.education-box {
+  border-left: 3px solid #36e0df;
+  padding: 10px 25px;
+  margin-bottom: 20px;
 }
 
-.project-card p {
-    color: #c4c4d4;
-    line-height: 1.7;
+.education-box h3 {
+  color: #36e0df;
+  margin-bottom: 8px;
 }
 
-.project-tag {
-    display: inline-block;
-    margin-top: 18px;
-    padding: 6px 12px;
-    background: #8b5cf633;
-    border-radius: 20px;
-    color: #d8b4fe;
-    font-size: 13px;
+.education-box p {
+  color: #c4d2df;
+  line-height: 1.6;
 }
 
-.contact-box {
-    text-align: center;
-    line-height: 2;
+.contact p {
+  color: #c4d2df;
+  line-height: 2;
 }
 
-.contact-box p {
-    color: #c4c4d4;
-    margin-bottom: 20px;
+.contact a {
+  color: #36e0df;
+  text-decoration: none;
 }
 
 footer {
+  text-align: center;
+  padding: 25px;
+  color: #8fa7b9;
+  border-top: 1px solid #24516b;
+}
+
+@media(max-width:700px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav a {
+    margin: 0 7px;
+    font-size: 12px;
+  }
+
+  .hero {
+    flex-direction: column;
     text-align: center;
-    padding: 25px;
-    color: #aaa;
-    border-top: 1px solid #ffffff15;
-}
+    padding-top: 50px;
+  }
 
-.reveal {
-    animation: appear 1s ease both;
-}
-
-@keyframes appear {
-    from {
-        opacity: 0;
-        transform: translateY(25px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-@media(max-width:600px) {
-    nav { gap: 18px; }
-    .role { font-size: 19px; }
-    section { padding: 55px 18px; }
-    .glass { padding: 22px; }
-}
-
-@media(prefers-reduced-motion:reduce) {
-    *, *::before, *::after {
-        animation: none !important;
-        scroll-behavior: auto !important;
-    }
+  .planet-area {
+    transform: scale(0.85);
+  }
 }
 </style>
 </head>
 
 <body>
 
-<header class="reveal">
-    <img src="portfolio%20logo.jpeg" alt="Swathi MS Logo" class="logo">
-
-    <h1>Hi, I'm Swathi! 👋</h1>
-
-    <div class="role">Aspiring Software Developer</div>
-
-    <p class="intro">
-        BTech Student | Python | Java | Web Development | Artificial Intelligence
-        <br><br>
-        Passionate about technology, creative problem solving
-        and building meaningful projects.
-    </p>
-
-    <div class="buttons">
-        <a href="#projects" class="btn">Explore My Projects ✨</a>
-        <a href="https://github.com/murahriswathi57-cyber"
-           target="_blank" rel="noopener" class="btn btn-outline">
-           GitHub Profile
-        </a>
-    </div>
-</header>
-
-<nav>
+<header>
+  <div class="logo">SWATHI.</div>
+  <nav>
     <a href="#about">About</a>
     <a href="#skills">Skills</a>
     <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
     <a href="#contact">Contact</a>
-</nav>
+  </nav>
+</header>
 
-<section id="about" class="reveal">
-    <h2 class="section-title">About Me 💜</h2>
-    <div class="glass">
-        <p class="about-text">
-            Hello! I'm Swathi, a BTech student interested in
-            programming, software development and Artificial Intelligence.
-            I enjoy learning new technologies, improving my coding skills
-            and creating useful projects.
-            My goal is to become a skilled software developer
-            and turn creative ideas into reality.
-        </p>
-    </div>
+<div class="hero">
+  <div class="hero-text">
+    <div class="tag">WELCOME TO MY DIGITAL SPACE</div>
+    <h1>Hello, I'm <span>Swathi</span></h1>
+    <p>
+      A passionate Computer Science student interested in
+      technology, web development and creative problem solving.
+      I enjoy learning new skills and building useful projects.
+    </p>
+    <a class="btn" href="#projects">Explore My Work</a>
+  </div>
+
+  <div class="planet-area">
+    <div class="orbit"></div>
+    <div class="planet"></div>
+  </div>
+</div>
+
+<section class="about" id="about">
+  <h2 class="section-title">About Me</h2>
+  <p>
+    I am a B.Tech student who loves exploring technology and
+    developing creative solutions. I am currently improving my
+    programming and development skills. My goal is to become a
+    skilled developer and work on innovative projects.
+  </p>
 </section>
 
 <section id="skills">
-    <h2 class="section-title">My Skills 🚀</h2>
-    <div class="skills-grid">
-        <div class="glass skill-card">
-            <span>🐍</span>Python
-        </div>
-        <div class="glass skill-card">
-            <span>☕</span>Java
-        </div>
-        <div class="glass skill-card">
-            <span>🌐</span>HTML & CSS
-        </div>
-        <div class="glass skill-card">
-            <span>⚡</span>JavaScript
-        </div>
-        <div class="glass skill-card">
-            <span>🤖</span>Artificial Intelligence
-        </div>
-        <div class="glass skill-card">
-            <span>🗄️</span>SQL
-        </div>
-    </div>
+  <h2 class="section-title">My Skills</h2>
+  <div class="skills">
+    <div class="card"><h3>Python</h3><p>Programming fundamentals and problem solving.</p></div>
+    <div class="card"><h3>Java</h3><p>Learning Java and logical programming.</p></div>
+    <div class="card"><h3>HTML & CSS</h3><p>Building and styling web pages.</p></div>
+    <div class="card"><h3>SQL</h3><p>Database fundamentals and queries.</p></div>
+    <div class="card"><h3>GitHub</h3><p>Managing and sharing projects.</p></div>
+  </div>
 </section>
 
 <section id="projects">
-    <h2 class="section-title">My Projects 💻</h2>
-
-    <div class="projects-grid">
-
-        <div class="glass project-card">
-            <h3>AI Email Writer</h3>
-            <p>A simple application that helps generate
-            professional email content using AI.</p>
-            <span class="project-tag">Python</span>
-            <span class="project-tag">AI</span>
-        </div>
-
-        <div class="glass project-card">
-            <h3>Weather App</h3>
-            <p>A weather application designed to display
-            weather information in a user-friendly interface.</p>
-            <span class="project-tag">HTML</span>
-            <span class="project-tag">CSS</span>
-        </div>
-
-        <div class="glass project-card">
-            <h3>News Finder</h3>
-            <p>A web application that helps users explore
-            and search for news articles.</p>
-            <span class="project-tag">Python</span>
-            <span class="project-tag">Streamlit</span>
-        </div>
-
-        <div class="glass project-card">
-            <h3>AI Travel Planner</h3>
-            <p>An AI-based project designed to help users
-            plan trips based on their preferences.</p>
-            <span class="project-tag">Python</span>
-            <span class="project-tag">AI</span>
-        </div>
-
+  <h2 class="section-title">My Projects</h2>
+  <div class="projects">
+    <div class="card">
+      <h3>AI Email Writer</h3>
+      <p>A project that helps generate professional email drafts.</p>
     </div>
+    <div class="card">
+      <h3>Weather App</h3>
+      <p>A web application for checking weather information.</p>
+    </div>
+    <div class="card">
+      <h3>News Finder</h3>
+      <p>A simple application to explore and search for news.</p>
+    </div>
+    <div class="card">
+      <h3>AI Travel Planner</h3>
+      <p>A project idea for planning trips based on user preferences.</p>
+    </div>
+  </div>
 </section>
 
-<section id="contact">
-    <h2 class="section-title">Let's Connect 💌</h2>
-    <div class="glass contact-box">
-        <p>
-            Thank you for visiting my portfolio!
-            <br>
-            I'm always excited to learn, collaborate
-            and explore new opportunities.
-        </p>
-        <a href="https://github.com/murahriswathi57-cyber"
-           target="_blank" rel="noopener" class="btn">
-           Connect on GitHub
-        </a>
-    </div>
+<section id="education">
+  <h2 class="section-title">Education</h2>
+  <div class="education-box">
+    <h3>Bachelor of Technology</h3>
+    <p>Annamacharya University</p>
+    <p>Computer Science and Engineering</p>
+    <p>Currently pursuing B.Tech</p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2 class="section-title">Contact Me</h2>
+  <p>Let's connect and build something meaningful!</p>
+  <p>GitHub:
+    <a href="https://github.com/murahariswathi57-cyber" target="_blank">
+      Visit My GitHub
+    </a>
+  </p>
+  <p>Email: Add your email address here</p>
 </section>
 
 <footer>
-    <p>Designed with 💜 by Swathi</p>
-    <p>© 2026 Swathi | All Rights Reserved</p>
+  © 2026 Swathi | Designed with creativity
 </footer>
 
 </body>
